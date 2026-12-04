@@ -1,5 +1,46 @@
 [
  {
+  "file": "2026-12-04-0505-espn.json",
+  "date": "2026-12-04",
+  "started": "2026-12-04T05:05:34.323Z",
+  "feed": "espn",
+  "leagues": [
+   "nba"
+  ],
+  "games": 1,
+  "gameNames": [
+   "NBA UTAH @ POR"
+  ],
+  "plays": 92,
+  "crossings": 52,
+  "measured": 50,
+  "medianFeedDelay": 35.8255,
+  "medianFeedDelayNba": 35.8255,
+  "medianFeedDelayNfl": null,
+  "medianKalshiDelay": 51.7295,
+  "feedFirstShare": 0.78,
+  "staleChances": 18,
+  "medianStaleEdge": 0.06,
+  "scoringPlays": 24,
+  "medianGameLineDelay": 26.7215,
+  "propMove": 0.5,
+  "propStart": 29.5935,
+  "propT50": 39.9765,
+  "propT90": 49.102500000000006,
+  "propSteps": 2,
+  "propTraded": 47,
+  "propLeftAtSeen": 0.99,
+  "gameMoved": 5,
+  "gameMove": 0.02,
+  "gameStart": 18.849,
+  "gameT50": 18.849,
+  "gameT90": 18.849,
+  "gameSteps": 1,
+  "gameTraded": 180871,
+  "gameLeftAtSeen": 0,
+  "markets": 766
+ },
+ {
   "file": "2026-12-03-2130-espn.json",
   "date": "2026-12-03",
   "started": "2026-12-03T21:30:58.653Z",
