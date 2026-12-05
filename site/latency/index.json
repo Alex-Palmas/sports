@@ -1,5 +1,47 @@
 [
  {
+  "file": "2026-12-04-2332-espn.json",
+  "date": "2026-12-04",
+  "started": "2026-12-04T23:32:58.093Z",
+  "feed": "espn",
+  "leagues": [
+   "nba"
+  ],
+  "games": 2,
+  "gameNames": [
+   "NBA PHI @ ATL",
+   "NBA SA @ DAL"
+  ],
+  "plays": 914,
+  "crossings": 394,
+  "measured": 254,
+  "medianFeedDelay": 33.486000000000004,
+  "medianFeedDelayNba": 33.486000000000004,
+  "medianFeedDelayNfl": null,
+  "medianKalshiDelay": 51.375,
+  "feedFirstShare": 0.6850393700787402,
+  "staleChances": 126,
+  "medianStaleEdge": 0.135,
+  "scoringPlays": 241,
+  "medianGameLineDelay": 21.123,
+  "propMove": 0.31,
+  "propStart": 20.625,
+  "propT50": 38.934,
+  "propT90": 45.101,
+  "propSteps": 2,
+  "propTraded": 103,
+  "propLeftAtSeen": 0.768,
+  "gameMoved": 136,
+  "gameMove": 0.03,
+  "gameStart": 15.336,
+  "gameT50": 19.4635,
+  "gameT90": 21.127000000000002,
+  "gameSteps": 1,
+  "gameTraded": 36658,
+  "gameLeftAtSeen": 0,
+  "markets": 1911
+ },
+ {
   "file": "2026-12-04-0505-espn.json",
   "date": "2026-12-04",
   "started": "2026-12-04T05:05:34.323Z",
