@@ -1,5 +1,47 @@
 [
  {
+  "file": "2026-12-05-2251-espn.json",
+  "date": "2026-12-05",
+  "started": "2026-12-05T22:51:25.937Z",
+  "feed": "espn",
+  "leagues": [
+   "nba"
+  ],
+  "games": 2,
+  "gameNames": [
+   "NBA BOS @ DET",
+   "NBA MEM @ POR"
+  ],
+  "plays": 762,
+  "crossings": 322,
+  "measured": 223,
+  "medianFeedDelay": 33.8125,
+  "medianFeedDelayNba": 33.8125,
+  "medianFeedDelayNfl": null,
+  "medianKalshiDelay": 64.16300000000001,
+  "feedFirstShare": 0.7354260089686099,
+  "staleChances": 114,
+  "medianStaleEdge": 0.11,
+  "scoringPlays": 163,
+  "medianGameLineDelay": 19.79,
+  "propMove": 0.305,
+  "propStart": 24.9065,
+  "propT50": 37.486000000000004,
+  "propT90": 44.414,
+  "propSteps": 2,
+  "propTraded": 59,
+  "propLeftAtSeen": 0.987,
+  "gameMoved": 103,
+  "gameMove": 0.03,
+  "gameStart": 17.414,
+  "gameT50": 21.373,
+  "gameT90": 22.988,
+  "gameSteps": 1,
+  "gameTraded": 30580,
+  "gameLeftAtSeen": 0,
+  "markets": 1902
+ },
+ {
   "file": "2026-12-04-2332-espn.json",
   "date": "2026-12-04",
   "started": "2026-12-04T23:32:58.093Z",
