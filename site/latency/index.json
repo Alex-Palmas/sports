@@ -1,5 +1,47 @@
 [
  {
+  "file": "2026-12-09-0209-espn.json",
+  "date": "2026-12-09",
+  "started": "2026-12-09T02:09:13.717Z",
+  "feed": "espn",
+  "leagues": [
+   "nba"
+  ],
+  "games": 2,
+  "gameNames": [
+   "NBA BOS @ ATL",
+   "NBA SA @ MEM"
+  ],
+  "plays": 603,
+  "crossings": 246,
+  "measured": 224,
+  "medianFeedDelay": 32.627,
+  "medianFeedDelayNba": 32.627,
+  "medianFeedDelayNfl": null,
+  "medianKalshiDelay": 53.664,
+  "feedFirstShare": 0.7276785714285714,
+  "staleChances": 89,
+  "medianStaleEdge": 0.03,
+  "scoringPlays": 121,
+  "medianGameLineDelay": 25.216,
+  "propMove": 0.485,
+  "propStart": 23.917,
+  "propT50": 36.736,
+  "propT90": 42.3735,
+  "propSteps": 2,
+  "propTraded": 51,
+  "propLeftAtSeen": 0.866,
+  "gameMoved": 40,
+  "gameMove": 0.01,
+  "gameStart": 19.526,
+  "gameT50": 25.4175,
+  "gameT90": 28.052500000000002,
+  "gameSteps": 1,
+  "gameTraded": 53788.5,
+  "gameLeftAtSeen": 0,
+  "markets": 1841
+ },
+ {
   "file": "2026-12-06-2257-espn.json",
   "date": "2026-12-06",
   "started": "2026-12-06T22:57:19.766Z",
