@@ -1,5 +1,48 @@
 [
  {
+  "file": "2026-12-12-1927-espn.json",
+  "date": "2026-12-12",
+  "started": "2026-12-12T19:27:50.494Z",
+  "feed": "espn",
+  "leagues": [
+   "nba"
+  ],
+  "games": 3,
+  "gameNames": [
+   "NBA MIL @ MEM",
+   "NBA CHA @ WSH",
+   "NBA ORL @ PHI"
+  ],
+  "plays": 804,
+  "crossings": 298,
+  "measured": 216,
+  "medianFeedDelay": 31.176499999999997,
+  "medianFeedDelayNba": 31.176499999999997,
+  "medianFeedDelayNfl": null,
+  "medianKalshiDelay": 54.095,
+  "feedFirstShare": 0.6898148148148148,
+  "staleChances": 120,
+  "medianStaleEdge": 0.16,
+  "scoringPlays": 198,
+  "medianGameLineDelay": 24.506999999999998,
+  "propMove": 0.31,
+  "propStart": 26.713500000000003,
+  "propT50": 38.532,
+  "propT90": 50.335,
+  "propSteps": 2,
+  "propTraded": 146,
+  "propLeftAtSeen": 0.955,
+  "gameMoved": 86,
+  "gameMove": 0.02,
+  "gameStart": 16.643,
+  "gameT50": 22.430500000000002,
+  "gameT90": 28.1765,
+  "gameSteps": 1,
+  "gameTraded": 16764,
+  "gameLeftAtSeen": 0,
+  "markets": 2847
+ },
+ {
   "file": "2026-12-09-0209-espn.json",
   "date": "2026-12-09",
   "started": "2026-12-09T02:09:13.717Z",
