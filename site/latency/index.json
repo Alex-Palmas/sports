@@ -1,5 +1,48 @@
 [
  {
+  "file": "2026-12-23-0214-espn.json",
+  "date": "2026-12-23",
+  "started": "2026-12-23T02:14:30.074Z",
+  "feed": "espn",
+  "leagues": [
+   "nba"
+  ],
+  "games": 3,
+  "gameNames": [
+   "NBA TOR @ WSH",
+   "NBA DET @ OKC",
+   "NBA DAL @ GS"
+  ],
+  "plays": 801,
+  "crossings": 434,
+  "measured": 312,
+  "medianFeedDelay": 31.616,
+  "medianFeedDelayNba": 31.616,
+  "medianFeedDelayNfl": null,
+  "medianKalshiDelay": 49.756,
+  "feedFirstShare": 0.6634615384615384,
+  "staleChances": 158,
+  "medianStaleEdge": 0.24,
+  "scoringPlays": 209,
+  "medianGameLineDelay": 19.346,
+  "propMove": 0.365,
+  "propStart": 21.347,
+  "propT50": 37.323499999999996,
+  "propT90": 42.656,
+  "propSteps": 2,
+  "propTraded": 178,
+  "propLeftAtSeen": 0.941,
+  "gameMoved": 114,
+  "gameMove": 0.03,
+  "gameStart": 12.246,
+  "gameT50": 18.7335,
+  "gameT90": 21.1585,
+  "gameSteps": 1,
+  "gameTraded": 53487,
+  "gameLeftAtSeen": 0,
+  "markets": 2610
+ },
+ {
   "file": "2026-12-21-2316-espn.json",
   "date": "2026-12-21",
   "started": "2026-12-21T23:16:04.471Z",
