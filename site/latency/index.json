@@ -1,5 +1,46 @@
 [
  {
+  "file": "2026-12-24-2136-espn.json",
+  "date": "2026-12-24",
+  "started": "2026-12-24T21:36:00.212Z",
+  "feed": "espn",
+  "leagues": [
+   "nfl"
+  ],
+  "games": 1,
+  "gameNames": [
+   "NFL HOU @ PHI"
+  ],
+  "plays": 121,
+  "crossings": 20,
+  "measured": 13,
+  "medianFeedDelay": 39.068,
+  "medianFeedDelayNba": null,
+  "medianFeedDelayNfl": 39.068,
+  "medianKalshiDelay": 125.023,
+  "feedFirstShare": 0.6923076923076923,
+  "staleChances": 9,
+  "medianStaleEdge": 0.16,
+  "scoringPlays": 0,
+  "medianGameLineDelay": null,
+  "propMove": 0.245,
+  "propStart": 20.445,
+  "propT50": 37.63,
+  "propT90": 45.995000000000005,
+  "propSteps": 1,
+  "propTraded": 78,
+  "propLeftAtSeen": 0.918,
+  "gameMoved": 0,
+  "gameMove": null,
+  "gameStart": null,
+  "gameT50": null,
+  "gameT90": null,
+  "gameSteps": null,
+  "gameTraded": null,
+  "gameLeftAtSeen": null,
+  "markets": 1032
+ },
+ {
   "file": "2026-12-23-2136-espn.json",
   "date": "2026-12-23",
   "started": "2026-12-23T21:36:46.010Z",
